@@ -17,4 +17,4 @@
 ### EXTERNAL LINKS
 
 * [**Project on GitHub**](https://github.com/Mike4947/Dimensions-Reset)
-* [**Download Latest Release**](https://github.com/Mike4947/Dimensions-Reset/release)
+* [**Download Latest Release**](https://github.com/Mike4947/Dimensions-Reset/releases)
