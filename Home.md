@@ -231,4 +231,3 @@ Your `config.yml` file allows for deep customization.
       * **A:** Check three things: 1) Ensure `automated_resets.enabled` is `true` in your config. 2) Check your server console for any errors related to an invalid schedule format. 3) Check your `data.yml` to see the timestamp of the last reset; the next one will be based on that time.
 
 Thank you for using DimensionsReset\! We hope it's a valuable tool for your community.
-*(Wiki last updated from Saint-Charles-de-Bellechasse, Quebec on June 12, 2025)*
